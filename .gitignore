@@ -1,0 +1,7 @@
+dist/
+*.wgt
+*.p12
+*.crt
+*.csr
+device-profile.xml
+.DS_Store

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=1920, height=1080, initial-scale=1.0, user-scalable=no"/>
+    <title>Pi IPTV</title>
+    <link rel="stylesheet" href="style.css"/>
+    <script src="$WEBAPIS/webapis/webapis.js"></script>
+</head>
+<body>
+    <!-- Native hardware AVPlay plane -->
+    <object id="av-player" type="application/avplayer"></object>
+    <!-- Fallback HTML5 video for desktop browser testing -->
+    <video id="html-player" autoplay playsinline></video>
+
+    <!-- Shown only when no video is playing or on playback error -->
+    <div id="video-backdrop" class="video-backdrop">
+        <div class="backdrop-card">
+            <div class="backdrop-title" id="backdrop-title">Pi IPTV</div>
+            <div class="backdrop-sub" id="backdrop-sub">Select a channel to start watching</div>
+        </div>
+    </div>
+
+    <!-- Bottom Now Playing OSD -->
+    <div id="osd" class="osd">
+        <div class="osd-left">
+            <div id="osd-badge" class="badge"></div>
+            <div class="osd-meta">
+                <div id="osd-channel" class="osd-channel" dir="auto">Pi IPTV</div>
+                <div id="osd-group" class="osd-group">Loading playlist...</div>
+            </div>
+        </div>
+        <div class="osd-right">
+            <span id="status-pill" class="status-pill status-loading">LOADING</span>
+            <div class="osd-hints">
+                <span class="hint-chip">OK Guide</span>
+                <span class="hint-chip">CH +/- Zap</span>
+                <span class="hint-chip">Back Exit</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Right Slide-Over Channel Guide Sidebar -->
+    <aside id="sidebar" class="sidebar open">
+        <div class="sidebar-header">
+            <div class="brand-row">
+                <div class="brand-title">Pi IPTV</div>
+                <span id="source-pill" class="source-pill">Bundled</span>
+            </div>
+            <div id="channel-count" class="channel-count">0 channels</div>
+        </div>
+
+        <!-- Zone 0: Language Pills -->
+        <div id="lang-bar" class="pill-bar"></div>
+
+        <!-- Zone 1: Category Pills -->
+        <div id="cat-bar" class="pill-bar pill-bar-wrap"></div>
+
+        <!-- Zone 2: Scrollable Channel List -->
+        <div id="channel-list" class="channel-list"></div>
+
+        <div class="sidebar-footer">
+            <span>↑↓ Navigate</span>
+            <span>← Hide Guide</span>
+            <span>OK Watch</span>
+            <span>CH +/- Zap</span>
+        </div>
+    </aside>
+
+    <!-- Back-twice exit confirmation toast -->
+    <div id="toast" class="toast">Press Back again to exit</div>
+
+    <script src="app.js"></script>
+</body>
+</html>
