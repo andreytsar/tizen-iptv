@@ -1,4 +1,4 @@
-/* Pi IPTV for Samsung Tizen TV (Chromium 85+ & webapis.avplay) */
+/* IPTV for Samsung Tizen TV (Chromium 85+ & webapis.avplay) */
 (function () {
     "use strict";
 
@@ -476,7 +476,7 @@
 
     function showBackdrop(show, title, sub) {
         if (show) {
-            dom.backdropTitle.textContent = title || "Pi IPTV";
+            dom.backdropTitle.textContent = title || "IPTV";
             dom.backdropSub.textContent = sub || "";
             dom.backdrop.classList.remove("hidden");
         } else {

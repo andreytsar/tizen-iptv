@@ -1,8 +1,8 @@
-# Pi IPTV for Samsung Tizen TV
+# IPTV for Samsung Tizen TV
 
 Native Samsung Tizen TV web app port of [`andreytsar/pi-iptv`](https://github.com/andreytsar/pi-iptv), using hardware-accelerated `webapis.avplay` HLS playback and full Samsung TV remote navigation.
 
-![Pi IPTV for Samsung Tizen TV](docs/screenshot.png)
+![IPTV for Samsung Tizen TV](docs/screenshot.png)
 
 ## Features
 - **Hardware HLS Playback (`webapis.avplay`):** Plays public `.m3u8` streams directly without browser CORS limits and supports `#EXTVLCOPT:http-user-agent`.
